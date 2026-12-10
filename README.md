@@ -5,7 +5,7 @@ A production-ready, modular **Python 3.11+ / discord.py 2.x** bot template with:
 - Interactive **embed builder**
 - **Reaction-role** panels (reactions, buttons, dropdowns)
 - Interactive `/setup` **administration panel**
-- Full **SQLite** persistence, tests, and structured logging
+- Full **SQLite** persistence and structured logging
 
 Every feature is per-guild and configurable via slash commands — no source edits needed.
 
